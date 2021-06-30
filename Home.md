@@ -1,6 +1,6 @@
 Welcome to the video-player wiki!
 
-Videos resource folder should be of this following form:
+Videos resource folder should be in the following form:
                  
               Root:
                    -> /Algorithm and Data Structures
